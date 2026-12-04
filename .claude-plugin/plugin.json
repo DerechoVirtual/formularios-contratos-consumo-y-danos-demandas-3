@@ -1,0 +1,25 @@
+{
+  "name": "formularios-contratos-consumo-y-danos-demandas-3",
+  "version": "1.0.0",
+  "description": "Contratos civiles y consumo — Demandas y solicitudes III: 17 formularios revisados el 25-11-2026, cada uno convertido en una skill que lo rellena paso a paso. Para los contratos entre particulares y con consumidores: compraventa, préstamo, permuta, obra y servicios, renta vitalicia, arras y opción de compra, reclamaciones de consumo y cláusulas abusivas, y resolución e incumplimiento de contratos. Los accidentes, seguros y daños están en `formularios-accidentes-y-responsabilidad-civil`. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+  "author": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "displayName": "Contratos civiles y consumo — Demandas y solicitudes III · España",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://jurisprudenciator.lexiaipro.org/politica-de-privacidad",
+  "supportUrl": "https://jurisprudenciator.lexiaipro.org/incidencias",
+  "homepage": "https://jurisprudenciator.lexiaipro.org",
+  "termsOfServiceUrl": "https://jurisprudenciator.lexiaipro.org/terminos-y-condiciones",
+  "keywords": [
+    "jurisprudenciator",
+    "legal",
+    "españa",
+    "formularios",
+    "modelos",
+    "civil",
+    "contratos-y-responsabilidad"
+  ],
+  "repository": "https://github.com/DerechoVirtual/formularios-contratos-consumo-y-danos-demandas-3"
+}
